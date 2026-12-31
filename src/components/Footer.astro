@@ -125,8 +125,15 @@ const year = new Date().getFullYear();
     <div
       class="text-ink-500 mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/8 pt-8 text-xs sm:flex-row"
     >
-      <p>© {year} {site.legalName}. Alle Rechte vorbehalten.</p>
+      <p>
+        © <span data-copyright-year>{year}</span>
+        {site.legalName}. Alle Rechte vorbehalten.
+      </p>
       <p>{site.openingHours}</p>
     </div>
   </div>
 </footer>
+
+<script>
+  import "../scripts/copyright-year";
+</script>
